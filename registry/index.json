@@ -1,0 +1,71 @@
+{
+  "schema": "skill-registry/1",
+  "generated": "2026-12-22",
+  "skills": [
+    {
+      "id": "api-designer",
+      "name": "api-designer",
+      "description": "Design and review HTTP APIs. Covers resource modeling, versioning, error contracts, pagination, authentication, and OpenAPI documentation.",
+      "version": "1.0.0",
+      "tags": [
+        "api",
+        "rest",
+        "integration"
+      ],
+      "entrypoint": "skills/api-designer/SKILL.md",
+      "sha256": "bf47964969ccedae9b94028044b433da8b20185702a2c0111d224e92246b0b24"
+    },
+    {
+      "id": "backend-builder",
+      "name": "backend-builder",
+      "description": "Build and review server-side services. Covers architecture, data access, configuration, error handling, security basics, and deployment readiness.",
+      "version": "1.0.0",
+      "tags": [
+        "backend",
+        "server",
+        "services"
+      ],
+      "entrypoint": "skills/backend-builder/SKILL.md",
+      "sha256": "418ce93552e034665753d03619b55d71da42945902ca3eb318f2edf529171f3a"
+    },
+    {
+      "id": "frontend-builder",
+      "name": "frontend-builder",
+      "description": "Build, review, and refactor frontend web UIs with modern frameworks. Covers component structure, state, styling, accessibility, and performance.",
+      "version": "1.0.0",
+      "tags": [
+        "frontend",
+        "web",
+        "ui"
+      ],
+      "entrypoint": "skills/frontend-builder/SKILL.md",
+      "sha256": "cf19c24fdd60364cbde679d6725b69d159725e05e46444e23802923a85990acb"
+    },
+    {
+      "id": "monitoring-ops",
+      "name": "monitoring-ops",
+      "description": "Add observability to services and build alerting. Covers structured logging, metrics, tracing, SLOs, dashboards, and on-call readiness.",
+      "version": "1.0.0",
+      "tags": [
+        "monitoring",
+        "observability",
+        "sre"
+      ],
+      "entrypoint": "skills/monitoring-ops/SKILL.md",
+      "sha256": "1282584522d1d6ee19ef608d0480673140fcafdb2fb20bbff7884c75147eef4c"
+    },
+    {
+      "id": "test-engineer",
+      "name": "test-engineer",
+      "description": "Write and review tests across unit, integration, and end-to-end levels. Covers test design, fixtures, flakiness elimination, and CI integration.",
+      "version": "1.0.0",
+      "tags": [
+        "testing",
+        "quality",
+        "ci"
+      ],
+      "entrypoint": "skills/test-engineer/SKILL.md",
+      "sha256": "0d2649644c824a32b51066b96642718f239fee0eb16ef627ac032a07e16028f0"
+    }
+  ]
+}
